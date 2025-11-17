@@ -8,11 +8,6 @@ export default function WelcomeScreen({ navigation }) {
       resizeMode="cover"
     >
       <View style={styles.container}>
-        {/* Header Circle with Title */}
-        <View style={styles.headerCircle}>
-          <Text style={styles.headerText}>JOYFUL</Text>
-        </View>
-
         {/* White Card */}
         <View style={styles.card}>
           <Text style={styles.welcome}>Welcome!</Text>
@@ -57,17 +52,6 @@ const styles = StyleSheet.create({
   },
   container: {
     flex: 1,
-    backgroundColor: 'transparent', // Make container transparent
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-  headerCircle: {
-    position: 'absolute',
-    top:90,
-    backgroundColor: '#BAE2FF',
-    width: 117,
-    height: 117,
-    borderRadius: 90,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -93,8 +77,8 @@ const styles = StyleSheet.create({
     marginBottom: 20,
   },
   cross: {
-    width: 300,
-    height: 300,
+    width: 250,
+    height: 250,
     marginBottom: 20,
   },
   subtitle: {
